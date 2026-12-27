@@ -3,40 +3,6 @@
 [ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/nodes/mds_world_game.gd" id="1_qpefm"]
 [ext_resource type="PackedScene" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/mds_player.tscn" id="2_tb2lt"]
 [ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/mds_player.gd" id="3_cfc7e"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/mds_player_visual.gd" id="4_gh0px"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/state/mds_state_machine.gd" id="5_v33yl"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_idle_state.gd" id="6_2tki7"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_run_state.gd" id="7_ib7ph"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_jump_state.gd" id="8_vuohh"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_fall_state.gd" id="9_3gvs5"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_crouch_state.gd" id="10_mc3al"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_wall_slide_state.gd" id="11_bqa6y"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_wall_jump_state.gd" id="12_du4n2"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_wall_cling_state.gd" id="13_ra4rb"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_wall_run_state.gd" id="14_ple6s"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_dash_state.gd" id="15_jo4nb"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_air_dash_state.gd" id="16_56gn1"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_slide_state.gd" id="17_avmo2"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_ledge_grab_state.gd" id="18_vyqle"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_ledge_climb_state.gd" id="19_xoeau"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_climb_state.gd" id="20_6qn5j"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_swim_state.gd" id="21_wj41c"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_glide_state.gd" id="22_baljx"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_fly_state.gd" id="23_t2ssd"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_grapple_state.gd" id="24_7noa1"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_swing_state.gd" id="25_3xib3"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_ground_pound_state.gd" id="26_5628o"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_attack_state.gd" id="27_fuuk6"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_hurt_state.gd" id="28_cwgap"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_dead_state.gd" id="29_svdf4"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_rest_state.gd" id="30_lh772"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/states/mds_player_locked_state.gd" id="31_66xay"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/combat/mds_health.gd" id="32_0s2o4"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/mds_input_buffer.gd" id="33_4mai8"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/combat/mds_hurtbox.gd" id="34_w37fy"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/combat/mds_knockback.gd" id="35_7x3ck"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/combat/mds_attack_controller.gd" id="36_vvpk2"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/player/mds_player_powers.gd" id="37_o46vb"]
 [ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/mds_gameplay.gd" id="38_vqo61"]
 [ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/nodes/mds_room_camera.gd" id="39_pwsyv"]
 [ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/nodes/mds_camera_director.gd" id="40_lon8v"]
@@ -55,13 +21,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1qrpi"]
 size = Vector2(28, 60)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_50xid"]
-size = Vector2(22.4, 54)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_sqq5u"]
-size = Vector2(44, 68)
-
-[node name="OoooGame97Game" type="Node2D" unique_id=638345672 node_paths=PackedStringArray("player", "camera", "map_view", "room_camera")]
+[node name="OoooGame97Game" type="Node2D" unique_id=801782515 node_paths=PackedStringArray("player", "camera", "map_view", "room_camera")]
 script = ExtResource("1_qpefm")
 world_file = "res://world/main.mdsworld.json"
 starting_room = "Threshold_01"
@@ -75,216 +35,34 @@ save_file = "user://oooo_game_97_save.json"
 exploration_file = "user://oooo_game_97_exploration.json"
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=1769360487 instance=ExtResource("2_tb2lt")]
+z_index = 8
 script = ExtResource("3_cfc7e")
 abilities_without_game = PackedStringArray()
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1413310692]
 shape = SubResource("RectangleShape2D_1qrpi")
 
-[node name="Visual" type="Node2D" parent="Player" unique_id=1214717913]
-script = ExtResource("4_gh0px")
-
-[node name="StateMachine" type="Node" parent="Player" unique_id=1527680518]
-script = ExtResource("5_v33yl")
-initial_state = &"Fall"
-
-[node name="Idle" type="Node" parent="Player/StateMachine" unique_id=1320856487]
-script = ExtResource("6_2tki7")
-
-[node name="Run" type="Node" parent="Player/StateMachine" unique_id=1164377767]
-script = ExtResource("7_ib7ph")
-
-[node name="Jump" type="Node" parent="Player/StateMachine" unique_id=1110962300]
-script = ExtResource("8_vuohh")
-trigger = 3
-priority = 25
-
-[node name="Fall" type="Node" parent="Player/StateMachine" unique_id=1399914475]
-script = ExtResource("9_3gvs5")
-
-[node name="Crouch" type="Node" parent="Player/StateMachine" unique_id=1016704546]
-script = ExtResource("10_mc3al")
-trigger = 1
-priority = 5
-
-[node name="WallSlide" type="Node" parent="Player/StateMachine" unique_id=1095667722]
-script = ExtResource("11_bqa6y")
-required_ability = "wall_jump"
-trigger = 2
-priority = 30
-
-[node name="WallJump" type="Node" parent="Player/StateMachine" unique_id=1767613429]
-script = ExtResource("12_du4n2")
-required_ability = "wall_jump"
-
-[node name="WallCling" type="Node" parent="Player/StateMachine" unique_id=1767613430]
-script = ExtResource("13_ra4rb")
-required_ability = "cling_grip"
-trigger = 2
-priority = 32
-
-[node name="WallRun" type="Node" parent="Player/StateMachine" unique_id=1767613432]
-script = ExtResource("14_ple6s")
-required_ability = "wall_run"
-trigger = 2
-priority = 34
-
-[node name="Dash" type="Node" parent="Player/StateMachine" unique_id=1430733393]
-script = ExtResource("15_jo4nb")
-required_ability = "dash"
-trigger = 1
-priority = 30
-
-[node name="AirDash" type="Node" parent="Player/StateMachine" unique_id=973582141]
-script = ExtResource("16_56gn1")
-required_ability = "air_dash"
-trigger = 2
-priority = 60
-
-[node name="Slide" type="Node" parent="Player/StateMachine" unique_id=1560379598]
-script = ExtResource("17_avmo2")
-required_ability = "slide"
-trigger = 1
-priority = 40
-
-[node name="LedgeGrab" type="Node" parent="Player/StateMachine" unique_id=1593702454]
-script = ExtResource("18_vyqle")
-required_ability = "ledge_grab"
-trigger = 2
-priority = 35
-
-[node name="LedgeClimb" type="Node" parent="Player/StateMachine" unique_id=1090182298]
-script = ExtResource("19_xoeau")
-required_ability = "ledge_grab"
-
-[node name="Climb" type="Node" parent="Player/StateMachine" unique_id=1608936706]
-script = ExtResource("20_6qn5j")
-required_ability = "climb"
-trigger = 3
-priority = 45
-
-[node name="Swim" type="Node" parent="Player/StateMachine" unique_id=685513753]
-script = ExtResource("21_wj41c")
-required_ability = "swim"
-trigger = 3
-priority = 70
-
-[node name="Glide" type="Node" parent="Player/StateMachine" unique_id=99262139]
-script = ExtResource("22_baljx")
-required_ability = "glide"
-trigger = 2
-priority = 20
-
-[node name="Fly" type="Node" parent="Player/StateMachine" unique_id=1767613431]
-script = ExtResource("23_t2ssd")
-required_ability = "fly"
-trigger = 3
-priority = 66
-
-[node name="Grapple" type="Node" parent="Player/StateMachine" unique_id=807381691]
-script = ExtResource("24_7noa1")
-required_ability = "grapple"
-trigger = 3
-priority = 65
-
-[node name="Swing" type="Node" parent="Player/StateMachine" unique_id=1767613433]
-script = ExtResource("25_3xib3")
-required_ability = "swing"
-trigger = 2
-priority = 64
-
-[node name="GroundPound" type="Node" parent="Player/StateMachine" unique_id=530526395]
-script = ExtResource("26_5628o")
-required_ability = "ground_pound"
-trigger = 2
-priority = 70
-
-[node name="Attack" type="Node" parent="Player/StateMachine" unique_id=40058991]
-script = ExtResource("27_fuuk6")
-
-[node name="Hurt" type="Node" parent="Player/StateMachine" unique_id=2132824672]
-script = ExtResource("28_cwgap")
-
-[node name="Dead" type="Node" parent="Player/StateMachine" unique_id=1684661496]
-script = ExtResource("29_svdf4")
-
-[node name="Rest" type="Node" parent="Player/StateMachine" unique_id=1877220590]
-script = ExtResource("30_lh772")
-
-[node name="Locked" type="Node" parent="Player/StateMachine" unique_id=1155611619]
-script = ExtResource("31_66xay")
-
-[node name="Health" type="Node" parent="Player" unique_id=2032783195]
-script = ExtResource("32_0s2o4")
-
-[node name="InputBuffer" type="Node" parent="Player" unique_id=103653020]
-script = ExtResource("33_4mai8")
-actions = PackedStringArray("jump", "dash", "attack", "special", "grapple", "fly", "shadow", "time", "throw")
-
-[node name="Hurtbox" type="Area2D" parent="Player" unique_id=887490188]
-script = ExtResource("34_w37fy")
-team = 0
-particle_palette = PackedColorArray()
-
-[node name="Shape" type="CollisionShape2D" parent="Player/Hurtbox" unique_id=1482477176]
-shape = SubResource("RectangleShape2D_50xid")
-
-[node name="Knockback" type="Node" parent="Player" unique_id=145288949]
-script = ExtResource("35_7x3ck")
-
-[node name="Attacks" type="Node2D" parent="Player" unique_id=1966820858]
-script = ExtResource("36_vvpk2")
-blocked_states = PackedStringArray("Locked", "Rest", "Dead", "Hurt", "LedgeGrab", "LedgeClimb", "Climb", "Grapple", "Swing", "WallRun", "Slide", "Dash", "AirDash", "GroundPound", "Swim")
-
-[node name="Powers" type="Node2D" parent="Player" unique_id=1767613434]
-script = ExtResource("37_o46vb")
-blocked_states = PackedStringArray("Locked", "Rest", "Dead")
-
-[node name="WallCheckL" type="RayCast2D" parent="Player" unique_id=886291723]
-position = Vector2(0, 4)
-target_position = Vector2(-20, 0)
-
-[node name="WallCheckR" type="RayCast2D" parent="Player" unique_id=372236063]
-position = Vector2(0, 4)
-target_position = Vector2(20, 0)
-
-[node name="LedgeCheck" type="RayCast2D" parent="Player" unique_id=1577190603]
-position = Vector2(0, -36)
-target_position = Vector2(24, 0)
-
-[node name="CeilingCheck" type="RayCast2D" parent="Player" unique_id=1904571378]
-target_position = Vector2(0, -60)
-
-[node name="InteractArea" type="Area2D" parent="Player" unique_id=637934706]
-collision_layer = 256
-collision_mask = 256
-
-[node name="Shape" type="CollisionShape2D" parent="Player/InteractArea" unique_id=298855370]
-shape = SubResource("RectangleShape2D_sqq5u")
-
-[node name="Camera2D" type="Camera2D" parent="Player" unique_id=611040222]
-
-[node name="Gameplay" type="Node" parent="." unique_id=946826605]
+[node name="Gameplay" type="Node" parent="." unique_id=1313584180]
 script = ExtResource("38_vqo61")
 
-[node name="RoomCamera" type="Node2D" parent="." unique_id=1935663751 node_paths=PackedStringArray("camera", "target")]
+[node name="RoomCamera" type="Node2D" parent="." unique_id=1747728382 node_paths=PackedStringArray("camera", "target")]
 script = ExtResource("39_pwsyv")
 camera = NodePath("../Player/Camera2D")
 target = NodePath("../Player")
 
-[node name="Director" type="Node" parent="RoomCamera" unique_id=848316422]
+[node name="Director" type="Node" parent="RoomCamera" unique_id=1745347156]
 script = ExtResource("40_lon8v")
 quiet_states = PackedStringArray("IDLE", "PATROL", "PASSIVE", "INTRO", "INACTIVE", "DEAD", "WANDER", "REST", "SLEEP")
 
-[node name="Music" type="Node" parent="." unique_id=1229860932]
+[node name="Music" type="Node" parent="." unique_id=1996859997]
 script = ExtResource("41_r3ggl")
 
-[node name="Sfx" type="Node" parent="." unique_id=951894039]
+[node name="Sfx" type="Node" parent="." unique_id=640131838]
 script = ExtResource("42_sueei")
 
-[node name="UI" type="CanvasLayer" parent="." unique_id=1322244716]
+[node name="UI" type="CanvasLayer" parent="." unique_id=1291534586]
 
-[node name="Map" type="Control" parent="UI" unique_id=972592892]
+[node name="Map" type="Control" parent="UI" unique_id=1434048432]
 clip_contents = true
 layout_mode = 3
 anchors_preset = 1
@@ -294,32 +72,33 @@ offset_left = -320.0
 offset_top = 12.0
 offset_right = -12.0
 offset_bottom = 220.0
+grow_horizontal = 0
 script = ExtResource("43_qhxlk")
 world_file = "res://world/main.mdsworld.json"
 show_item_marks = true
 follow_player = true
 
-[node name="AreaTitle" type="Control" parent="UI" unique_id=1572952842]
+[node name="AreaTitle" type="Control" parent="UI" unique_id=932390902]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("44_qw2kp")
 
-[node name="ObjectiveBanner" type="Control" parent="UI" unique_id=347543770]
+[node name="ObjectiveBanner" type="Control" parent="UI" unique_id=1902011803]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("45_ftkif")
 
-[node name="Hud" type="Control" parent="UI" unique_id=660504749]
+[node name="Hud" type="Control" parent="UI" unique_id=1749255619]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("46_71bxy")
 
-[node name="Toast" type="Control" parent="UI" unique_id=33310722]
+[node name="Toast" type="Control" parent="UI" unique_id=408674880]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("47_8jd3k")
 
-[node name="AbilityPopup" type="Control" parent="UI" unique_id=1755502386]
+[node name="AbilityPopup" type="Control" parent="UI" unique_id=1793731563]
 process_mode = 3
 visible = false
 layout_mode = 3
@@ -328,34 +107,40 @@ mouse_filter = 2
 script = ExtResource("48_tssr6")
 confirm_actions = PackedStringArray("ui_accept", "jump", "attack", "interact")
 
-[node name="PauseMenu" type="Control" parent="UI" unique_id=1813174990]
+[node name="PauseMenu" type="Control" parent="UI" unique_id=1076378889]
 process_mode = 3
 visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("49_i3uta")
 close_actions = PackedStringArray("ui_cancel", "pause")
 
-[node name="DialogueBox" type="Control" parent="UI" unique_id=374248310]
+[node name="DialogueBox" type="Control" parent="UI" unique_id=225158473]
 process_mode = 3
 visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("50_hl454")
 advance_actions = PackedStringArray("ui_accept", "interact", "jump", "attack")
 close_actions = PackedStringArray()
 
-[node name="ShopScreen" type="Control" parent="UI" unique_id=1204628659]
+[node name="ShopScreen" type="Control" parent="UI" unique_id=1428634453]
 process_mode = 3
 visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("51_vf1qt")
 close_actions = PackedStringArray("ui_cancel")

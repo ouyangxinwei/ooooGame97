@@ -1,8 +1,17 @@
 {
 	"areas": {
+		"Canopy": {
+			"background": "deep_water",
+			"color": "#3d6b7d",
+			"objective": "Defeat the Mosskeeper",
+			"objective_done_when": "boss:Mosskeeper",
+			"title": "Canopy"
+		},
 		"Threshold": {
 			"background": "forest_canopy",
 			"color": "#4d784e",
+			"objective": "Find a way up",
+			"objective_done_when": "ability:double_jump",
 			"title": "Threshold"
 		}
 	},
@@ -14,6 +23,75 @@
 	"name": "ooooGame97",
 	"pins": [],
 	"rooms": {
+		"Canopy_01": {
+			"area": "Canopy",
+			"gates": {
+				"bot1": {
+					"pos": [
+						576,
+						648
+					],
+					"side": "bot",
+					"to": "Threshold_02",
+					"to_gate": "top1"
+				},
+				"right1": {
+					"pos": [
+						1152,
+						500
+					],
+					"side": "right",
+					"to": "Canopy_02",
+					"to_gate": "left1"
+				}
+			},
+			"layer": 0,
+			"origin": [
+				1152.0,
+				-648.0
+			],
+			"rects": [
+				[
+					0.0,
+					0.0,
+					1152.0,
+					648.0
+				]
+			],
+			"scene": "res://rooms/canopy_01.tscn",
+			"scene_path": "res://rooms/canopy_01.tscn"
+		},
+		"Canopy_02": {
+			"area": "Canopy",
+			"boss": "Mosskeeper",
+			"gates": {
+				"left1": {
+					"pos": [
+						0,
+						500
+					],
+					"side": "left",
+					"to": "Canopy_01",
+					"to_gate": "right1"
+				}
+			},
+			"layer": 0,
+			"origin": [
+				2304.0,
+				-648.0
+			],
+			"rects": [
+				[
+					0.0,
+					0.0,
+					1408.0,
+					648.0
+				]
+			],
+			"scene": "res://rooms/canopy_02.tscn",
+			"scene_path": "res://rooms/canopy_02.tscn",
+			"type": "boss"
+		},
 		"Threshold_01": {
 			"area": "Threshold",
 			"gates": {
@@ -54,6 +132,27 @@
 					"side": "left",
 					"to": "Threshold_01",
 					"to_gate": "right1"
+				},
+				"right1": {
+					"pos": [
+						1152,
+						500
+					],
+					"side": "right",
+					"to": "Threshold_03",
+					"to_gate": "left1"
+				},
+				"top1": {
+					"pos": [
+						576,
+						0
+					],
+					"requires": [
+						"double_jump"
+					],
+					"side": "top",
+					"to": "Canopy_01",
+					"to_gate": "bot1"
 				}
 			},
 			"layer": 0,
@@ -71,6 +170,73 @@
 			],
 			"scene": "res://rooms/threshold_02.tscn",
 			"scene_path": "res://rooms/threshold_02.tscn"
+		},
+		"Threshold_03": {
+			"area": "Threshold",
+			"gates": {
+				"left1": {
+					"pos": [
+						0,
+						500
+					],
+					"side": "left",
+					"to": "Threshold_02",
+					"to_gate": "right1"
+				},
+				"right1": {
+					"pos": [
+						1152,
+						500
+					],
+					"side": "right",
+					"to": "Threshold_04",
+					"to_gate": "left1"
+				}
+			},
+			"layer": 0,
+			"origin": [
+				2304.0,
+				0.0
+			],
+			"rects": [
+				[
+					0.0,
+					0.0,
+					1152.0,
+					648.0
+				]
+			],
+			"scene": "res://rooms/threshold_03.tscn",
+			"scene_path": "res://rooms/threshold_03.tscn"
+		},
+		"Threshold_04": {
+			"area": "Threshold",
+			"gates": {
+				"left1": {
+					"pos": [
+						0,
+						500
+					],
+					"side": "left",
+					"to": "Threshold_03",
+					"to_gate": "right1"
+				}
+			},
+			"layer": 0,
+			"origin": [
+				3456.0,
+				0.0
+			],
+			"rects": [
+				[
+					0.0,
+					0.0,
+					1152.0,
+					648.0
+				]
+			],
+			"scene": "res://rooms/threshold_04.tscn",
+			"scene_path": "res://rooms/threshold_04.tscn"
 		}
 	},
 	"settings": {

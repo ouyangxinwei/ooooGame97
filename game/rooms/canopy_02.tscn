@@ -1,0 +1,180 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/nodes/mds_freeform.gd" id="1_mchas"]
+[ext_resource type="Resource" path="res://asset_packs/mossgrove/freeform/styles/mossy_rock.freeform.tres" id="2_c8hj6"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/enemies/mds_boss.gd" id="3_56tkj"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/resources/mds_enemy_data.gd" id="4_jwdlo"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/resources/mds_combat_stats.gd" id="5_i1mrl"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/enemies/mds_arena_door.gd" id="6_y041l"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/enemies/mds_boss_arena.gd" id="7_vecp0"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/nodes/mds_gate_barrier.gd" id="8_txi7q"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/world/mds_ability_pickup.gd" id="9_4xn6t"]
+[ext_resource type="Resource" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/data/dash.tres" id="10_lakrn"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/gameplay/world/mds_lore_tablet.gd" id="11_csmm5"]
+[ext_resource type="Script" path="res://addons/MetroidvaniaDeveloperSystem/nodes/mds_gate.gd" id="12_ja5j7"]
+[ext_resource type="Resource" path="res://asset_packs/mossgrove/freeform/styles/jungle_foliage.freeform.tres" id="13_56tkj"]
+[ext_resource type="Texture2D" path="res://asset_packs/mossgrove/freeform/clumps.png" id="14_jwdlo"]
+
+[sub_resource type="Resource" id="Resource_re8vt"]
+script = ExtResource("5_i1mrl")
+max_health = 18
+
+[sub_resource type="Resource" id="Resource_54vei"]
+script = ExtResource("4_jwdlo")
+id = "mosskeeper"
+display_name = "Mosskeeper"
+stats = SubResource("Resource_re8vt")
+currency_drop = Vector2i(40, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eub7y"]
+size = Vector2(30, 124)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qbl7g"]
+size = Vector2(48, 128)
+
+[node name="Canopy_02" type="Node2D" unique_id=1638220075]
+
+[node name="Freeform" type="Node2D" parent="." unique_id=1208166210]
+z_index = 1
+
+[node name="Rock" type="Node2D" parent="Freeform" unique_id=1919354110]
+script = ExtResource("1_mchas")
+points = PackedVector2Array(1504, 744, 1442.4615, 744, 1380.9231, 744, 1319.3846, 744, 1257.8462, 744, 1196.3076, 744, 1134.7693, 744, 1073.2307, 744, 1011.69226, 744, 950.1538, 744, 888.61536, 744, 827.0769, 744, 765.53845, 744, 704, 744, 642.4615, 744, 580.9231, 744, 519.3846, 744, 457.8462, 744, 396.30762, 744, 334.7693, 744, 273.2307, 744, 211.69238, 744, 150.15381, 744, 88.61548, 744, 27.076904, 744, -34.461548, 744, -96, 744, -96, 682.6667, -96, 621.3333, -96, 560, -24.199997, 560, 47.600006, 560, 119.40001, 560, 191.20001, 560, 263, 560, 334.80002, 560, 406.6, 560, 478.40002, 560, 550.2, 560, 622, 560, 693.8, 560, 765.60004, 560, 837.39996, 560, 909.2, 560, 981, 560, 1052.8, 560, 1124.6, 560, 1196.4, 560, 1268.2, 560, 1340, 560, 1344, 560, 1344, 556, 1344, 440, 1344, 436, 1340, 436, 1283.25, 436, 1226.5, 436, 1169.75, 436, 1113, 436, 1095, 418, 1072.2423, 360, 1078.7981, 302, 1078.8983, 244, 1095, 186, 1086.55, 168.45, 1069, 160, 1056, 160, 1038.45, 168.45, 1030, 186, 1040.2363, 244.66667, 1034.8, 303.33334, 1030, 362, 1012, 380, 988, 380, 970, 362, 970, 224, 949.2, 180.8, 906, 160, 845.8182, 176.3166, 785.63635, 175.79192, 725.4545, 182.5516, 665.2727, 183.18927, 605.09094, 182.84654, 544.90906, 205.74374, 484.7273, 200.02039, 424.54544, 168.93817, 364.36365, 168.98572, 304.18182, 178.17155, 244, 160, 200.8, 180.8, 180, 224, 180, 362, 162, 380, 138, 380, 120, 362, 106.71216, 302.13333, 96, 242.26666, 120, 182.4, 112.72, 167.28, 97.6, 160, 86.4, 160, 71.28, 167.28, 64, 182.4, 84.93829, 237.29999, 88, 292.2, 79.90772, 347.1, 64, 402, 46, 420, -1.3333359, 420, -48.66667, 420, -96, 420, -96, 355.5, -96, 291, -96, 226.5, -96, 162, -96, 97.5, -96, 33, -96, -31.5, -96, -96, -26.434784, -96, 43.130432, -96, 112.69565, -96, 182.26086, -96, 251.82608, -96, 321.3913, -96, 390.9565, -96, 460.52173, -96, 530.087, -96, 599.65216, -96, 669.2174, -96, 738.7826, -96, 808.3478, -96, 877.913, -96, 947.4783, -96, 1017.04346, -96, 1086.6086, -96, 1156.174, -96, 1225.7391, -96, 1295.3043, -96, 1364.8696, -96, 1434.4348, -96, 1504, -96, 1504, -26, 1504, 44, 1504, 114, 1504, 184, 1504, 254, 1504, 324, 1504, 393.99997, 1504, 464, 1504, 534, 1504, 604, 1504, 674)
+style = ExtResource("2_c8hj6")
+seed_value = 98776
+
+[node name="KeepClear" type="Node2D" parent="." unique_id=368955533]
+
+[node name="Area1" type="ReferenceRect" parent="KeepClear" unique_id=31082070 groups=["mds_protected"]]
+offset_left = 180.0
+offset_top = 300.0
+offset_right = 970.0
+offset_bottom = 560.0
+
+[node name="Area2" type="ReferenceRect" parent="KeepClear" unique_id=233189876 groups=["mds_protected"]]
+offset_left = 1030.0
+offset_top = 436.0
+offset_right = 1330.0
+offset_bottom = 560.0
+
+[node name="Boss" type="CharacterBody2D" parent="." unique_id=1749766363]
+z_index = 7
+position = Vector2(720, 512)
+script = ExtResource("3_56tkj")
+boss_name = "Mosskeeper"
+volley_count = 3
+attack_damage = 1
+rest_time = 1.2
+data = SubResource("Resource_54vei")
+respawn = 2
+body_size = Vector2(56, 96)
+gravity = 1800.0
+look = 5
+body_color = Color(0.32, 0.34, 0.42, 1)
+particle_palette = PackedColorArray()
+metadata/mds_boss_name = "Mosskeeper"
+
+[node name="Door150" type="StaticBody2D" parent="." unique_id=884994838]
+z_index = 7
+position = Vector2(150, 470)
+script = ExtResource("6_y041l")
+
+[node name="Door1000" type="StaticBody2D" parent="." unique_id=695308583]
+z_index = 7
+position = Vector2(1000, 470)
+script = ExtResource("6_y041l")
+
+[node name="BossArena" type="Area2D" parent="." unique_id=1125960228 node_paths=PackedStringArray("boss", "doors")]
+z_index = 7
+position = Vector2(612, 420)
+script = ExtResource("7_vecp0")
+boss = NodePath("../Boss")
+doors = [NodePath("../Door150"), NodePath("../Door1000")]
+size = Vector2(704, 280)
+
+[node name="RewardBarrier" type="StaticBody2D" parent="." unique_id=245516950]
+z_index = 7
+position = Vector2(1115, 498)
+script = ExtResource("8_txi7q")
+requires = PackedStringArray("boss:Mosskeeper")
+
+[node name="@CollisionShape2D@2" type="CollisionShape2D" parent="RewardBarrier" unique_id=353158745]
+shape = SubResource("RectangleShape2D_eub7y")
+
+[node name="Dash" type="Area2D" parent="." unique_id=1547622206]
+z_index = 7
+position = Vector2(1200, 516)
+script = ExtResource("9_4xn6t")
+ability = ExtResource("10_lakrn")
+metadata/mds_grants = PackedStringArray("dash")
+
+[node name="Tablet" type="Area2D" parent="." unique_id=1278980101]
+z_index = 7
+position = Vector2(1290, 560)
+script = ExtResource("11_csmm5")
+title = "End of the trail"
+text = "The way beyond is not built yet. Thank you for playing."
+
+[node name="Gates" type="Node2D" parent="." unique_id=1713454240]
+
+[node name="left1" type="Area2D" parent="Gates" unique_id=815791119]
+position = Vector2(0, 500)
+collision_layer = 0
+script = ExtResource("12_ja5j7")
+
+[node name="Shape" type="CollisionShape2D" parent="Gates/left1" unique_id=102145315]
+shape = SubResource("RectangleShape2D_qbl7g")
+
+[node name="FreeformBack" type="Node2D" parent="." unique_id=1651754503]
+z_index = -8
+
+[node name="Stalactite1" type="Node2D" parent="FreeformBack" unique_id=1568901684]
+script = ExtResource("1_mchas")
+points = PackedVector2Array(1044.9119, 140, 685.10535, 140, 685.10535, 176, 688.34467, 176, 706.7009, 231.63013, 725.0572, 176, 744.2111, 176, 769.3761, 238.98766, 794.54114, 176, 805.583, 176, 828.94037, 223.81761, 852.29767, 176, 861.5602, 176, 885.6554, 222.9836, 909.7506, 176, 922.2501, 176, 942.3265, 198.63634, 962.40283, 176, 974.843, 176, 996.46326, 205.7722, 1018.08356, 176, 1044.9119, 176)
+style = ExtResource("13_56tkj")
+solid = false
+smooth = false
+seed_value = 31497
+metadata/mds_decor = true
+
+[node name="StampsBack" type="Node2D" parent="." unique_id=50422336]
+z_index = -6
+
+[node name="Stamp1" type="Sprite2D" parent="StampsBack" unique_id=1881143199]
+position = Vector2(312.4959, 174.1022)
+rotation = -0.058797874
+scale = Vector2(0.79538375, 0.79538375)
+texture = ExtResource("14_jwdlo")
+centered = false
+offset = Vector2(-64, -2.56)
+region_enabled = true
+region_rect = Rect2(640, 128, 128, 128)
+metadata/mds_stamp = 13
+metadata/mds_stamp_set = "res://asset_packs/mossgrove/freeform/mossgrove.stamps.tres"
+metadata/mds_decor = true
+
+[node name="Stamp2" type="Sprite2D" parent="StampsBack" unique_id=1057766888]
+position = Vector2(632.87335, 177.62451)
+rotation = 0.027420823
+scale = Vector2(0.6407012, 0.6407012)
+texture = ExtResource("14_jwdlo")
+centered = false
+offset = Vector2(-64, -2.56)
+region_enabled = true
+region_rect = Rect2(640, 128, 128, 128)
+metadata/mds_stamp = 13
+metadata/mds_stamp_set = "res://asset_packs/mossgrove/freeform/mossgrove.stamps.tres"
+metadata/mds_decor = true
+
+[node name="Stamp3" type="Sprite2D" parent="StampsBack" unique_id=390198046]
+position = Vector2(819.47046, 172.79617)
+rotation = -3.091475
+scale = Vector2(0.60863584, -0.60863584)
+texture = ExtResource("14_jwdlo")
+centered = false
+offset = Vector2(-64, -2.56)
+region_enabled = true
+region_rect = Rect2(384, 128, 128, 128)
+metadata/mds_stamp = 11
+metadata/mds_stamp_set = "res://asset_packs/mossgrove/freeform/mossgrove.stamps.tres"
+metadata/mds_decor = true
