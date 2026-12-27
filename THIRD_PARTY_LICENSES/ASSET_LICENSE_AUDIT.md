@@ -22,6 +22,8 @@
 | 修改和再分发 | 允许 | 允许 | **NEEDS_REVIEW** |
 | 状态 | 声明清楚 | 声明清楚 | **NEEDS_REVIEW** |
 
+游戏工程 `game/` 目前只使用 Mossgrove，没有带入 Painted Parallax。
+
 ### Painted Parallax 需要确认的事项
 
 1. 作者生成图片时，GravityWrite 和底层模型的条款是否允许商业使用和再授权。

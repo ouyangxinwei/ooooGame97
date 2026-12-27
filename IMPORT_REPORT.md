@@ -56,9 +56,9 @@
 | 官方 headless 测试，6 个副本并行 | **FAIL** | 162 个场景运行完，161 个通过，1 个失败：`test_enemy_paths` |
 | `test_enemy_paths` 单独重跑 | PASS | 连续 2 次通过，13 项检查 0 失败 |
 | 官方 `run_all.tscn` 一次性串行运行 | NOT TESTED | 本次是逐个场景运行 |
-| GPU 渲染测试 | NOT TESTED | 官方基准图由 Linux 软件渲染生成，没有在本机运行 |
+| GPU 渲染测试（本机） | NOT TESTED | 官方基准图由 Linux 软件渲染生成，没有在本机运行 |
 | 人工试玩示例 | NOT TESTED | |
-| Godot 4.6.1 和 4.7.2 | NOT TESTED | 本机没有这两个版本；推送后由上游自带的 GitHub Actions 运行，结果见仓库的 Actions 页面 |
+| Godot 4.6.1、4.7.2 和 GPU 测试（GitHub Actions） | PASS | 推送导入提交后运行，[三项任务全部通过](https://github.com/ouyangxinwei/ooooGame97/actions/runs/51958413166) |
 
 `test_enemy_paths` 失败的检查是 “a path from one side of the wall to the other goes through the gap under it”。它只在并行运行时失败过一次，可能与当时的负载和时序有关，但没有查明根本原因，也没有为此修改 MDS 代码。
 
@@ -72,8 +72,8 @@
 
 ## 6. 尚未解决的问题
 
-1. **引擎版本未定。** 上游只在 4.6.1 和 4.7.2 上测试，本机是 4.8。用 4.8 导入会改写 `project.godot` 和 314 个 `.import` 文件。
-2. **游戏工程的位置未定。** 根目录的 `project.godot` 是上游的演示工程，不是我们的正式游戏。两种方案见 [PROJECT_README.md](PROJECT_README.md)。
+1. **引擎版本已定为 4.8（2026-12-27）。** 上游只在 4.6.1 和 4.7.2 上测试，遇到疑似引擎问题时用 4.7.2 对照。用 4.8 打开根目录工程会改写 `project.godot` 和 314 个 `.import` 文件。
+2. **游戏工程已建在 [game/](game/)（2026-12-27）。** 根目录的 `project.godot` 是上游的演示工程，不是我们的正式游戏。
 3. **`test_enemy_paths` 偶发失败**，原因未查明。
 4. **GitHub 的 Download ZIP 不完整。** 上游的 `.gitattributes` 会排除 `project.godot`、测试和本项目的说明文件，请用 `git clone`。
 5. **MCP 只整理了说明**，没有配置，也没有启用。

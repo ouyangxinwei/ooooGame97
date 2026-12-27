@@ -1,6 +1,6 @@
 # ooooGame97
 
-一款独立 2D Metroidvania 游戏的项目仓库，准备长期开发。目前只完成了框架导入，还没有自己的游戏内容。
+一款独立 2D Metroidvania 游戏的项目仓库，准备长期开发。目前完成了框架导入，并在 [game/](game/) 建立了游戏工程，里面有两个相连的起始房间。
 
 设计上参考《空洞骑士》的探索、地图、能力解锁、回溯和 Boss 战，但不使用它的角色、美术、音乐和文本。
 
@@ -24,7 +24,7 @@
 
 ## 打开示例
 
-需要 Godot 4.6 或更新版本。整个仓库只有一个 Godot 工程，就是根目录的 `project.godot`，它是**上游的演示工程**，所有示例都在里面。
+需要 Godot 4.6 或更新版本。所有示例都在根目录的 `project.godot` 里，它是**上游的演示工程**，不是我们的游戏。
 
 1. 用 `git clone` 获取仓库。不要用 GitHub 的 Download ZIP：上游的 `.gitattributes` 会让压缩包缺少 `project.godot`、测试和本项目的说明文件。
 2. 在 Godot 项目管理器中选择 **导入**，打开根目录的 `project.godot`，等待首次导入完成。
@@ -40,7 +40,7 @@
 | MDS 2.5D | `examples/mds25d_demo/game.tscn` | 暂不采用 |
 | MDS-SRP 渲染 | `examples/srp/srp_demo.tscn` | 暂不采用 |
 
-> **注意：** 用比 4.6 新的 Godot 打开时，编辑器会改写 `project.godot` 和许多 `.import` 文件。在 4.8 上实测改动了 1 个 `project.godot` 和 314 个 `.import` 文件。选定引擎版本之前，提交时不要把这些改动混进去。
+> **注意：** 用比 4.6 新的 Godot 打开时，编辑器会改写 `project.godot` 和许多 `.import` 文件。在 4.8 上实测改动了 1 个 `project.godot` 和 314 个 `.import` 文件。提交时不要把这些改动混进去。
 
 ## 运行测试
 
@@ -90,7 +90,10 @@ MDS 自带 MCP 服务器，由 GDScript 编写，不用另外安装，官方说�
 - 先研究 Gameplay Demo 和 Open World Demo
 - 先做出能从头玩到尾的主流程，再丰富美术和关卡
 
-建立自己的游戏工程前，要先决定它放在哪里：
+## 我们的游戏工程
 
-- **放在根目录工程里**，例如 `res://game/`：可以直接使用 `addons/`，最省事，但要和上游共用 `project.godot`。
-- **独立工程** `game/project.godot`：和上游分得清楚，但 Godot 工程读不到自己目录以外的文件，插件和用到的素材要复制或链接进去。
+正式游戏在 [game/](game/)，是一个独立的 Godot 工程，使用 **Godot 4.8**。运行、测试和目录说明见 [game/README.md](game/README.md)。
+
+- 平时只打开 `game/project.godot`。根目录的工程只用来看上游示例，Godot 会自动忽略其中的 `game/`。
+- `game/` 里放了 MDS 核心插件和 Mossgrove 的副本，因为 Godot 工程读不到自己目录以外的文件。
+- 官方原件留在根目录。升级时先更新原件，再同步副本，见 [MDS_VERSION.md](MDS_VERSION.md)。

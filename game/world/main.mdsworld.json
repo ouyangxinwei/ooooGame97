@@ -1,0 +1,85 @@
+{
+	"areas": {
+		"Threshold": {
+			"background": "forest_canopy",
+			"color": "#4d784e",
+			"title": "Threshold"
+		}
+	},
+	"format": "mds_world",
+	"layers": [
+		"Main"
+	],
+	"links": [],
+	"name": "ooooGame97",
+	"pins": [],
+	"rooms": {
+		"Threshold_01": {
+			"area": "Threshold",
+			"gates": {
+				"right1": {
+					"pos": [
+						1152,
+						500
+					],
+					"side": "right",
+					"to": "Threshold_02",
+					"to_gate": "left1"
+				}
+			},
+			"layer": 0,
+			"origin": [
+				0.0,
+				0.0
+			],
+			"rects": [
+				[
+					0.0,
+					0.0,
+					1152.0,
+					648.0
+				]
+			],
+			"scene": "res://rooms/threshold_01.tscn",
+			"scene_path": "res://rooms/threshold_01.tscn"
+		},
+		"Threshold_02": {
+			"area": "Threshold",
+			"gates": {
+				"left1": {
+					"pos": [
+						0,
+						500
+					],
+					"side": "left",
+					"to": "Threshold_01",
+					"to_gate": "right1"
+				}
+			},
+			"layer": 0,
+			"origin": [
+				1152.0,
+				0.0
+			],
+			"rects": [
+				[
+					0.0,
+					0.0,
+					1152.0,
+					648.0
+				]
+			],
+			"scene": "res://rooms/threshold_02.tscn",
+			"scene_path": "res://rooms/threshold_02.tscn"
+		}
+	},
+	"settings": {
+		"default_room_size": [
+			1152,
+			648
+		],
+		"grid": 64
+	},
+	"start_room": "Threshold_01",
+	"version": 1
+}
